@@ -1,0 +1,9 @@
+<suite name="OpenCart Suite">
+  <test name="OpenCart Tests">
+    <classes>
+      <!-- Single class containing all 4 test methods -->
+      <class name="scripts.Opencart"/>
+    </classes>
+  </test>
+  
+</suite>
